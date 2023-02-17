@@ -20,7 +20,6 @@ Our deadline:
 
 ----- Meeting Notes -----   
 
-
 Sean brought some reflections on administrative/sponsors <>  technical member of the sandbox and how administrative should take care to not be dictatorial in the direction of a open source project but act in a co-operative manner and facilitate the growth and building   
 
 We discuss about what we think the sandbox can offer (benefits) to the sandbox projects:  
