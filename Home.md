@@ -1,1 +1,1 @@
-Welcome to the sandbox wiki!
+# [ Use the Resources WIKI ](https://github.com/OpenDataforWeb3/Resources/wiki)
